@@ -59,5 +59,5 @@
   if (rm.addEventListener) rm.addEventListener('change', start); else if (rm.addListener) rm.addListener(start);
   start();
 
-  window.MunchiesLightning = { strike: strike, patterns: names, isReducedMotion: function () { return rm.matches; } };
+  window.MunchiesLightning = { strike: strike, pick: pick, patterns: names, isReducedMotion: function () { return rm.matches; } };
 })();

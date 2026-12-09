@@ -38,6 +38,11 @@
     <h1 class="logo"><img src="assets/munchies-logo.png" alt="THE MUNCHIES™" width="1375" height="768"></h1>
     <p class="teaser">You won't believe what we've conceived.</p>
     <a class="btn" href="#signup">Get launch news</a>
+    <div class="audio-controls" aria-label="Sound controls">
+      <button type="button" class="audio-btn theme-btn" id="theme-toggle" aria-pressed="false">&#9654; Press here to hear the Munchies theme song</button>
+      <button type="button" class="audio-btn thunder-btn" id="thunder-toggle" aria-pressed="true">&#9928; Thunder sounds: On</button>
+      <audio id="theme-audio" preload="none" src="assets/audio/munchies-theme-01.mp3"></audio>
+    </div>
   </div>
   <figure class="hero-cover">
     <img src="assets/img/issue1-cover.webp" width="800" height="1197" alt="Cover of Volume One, Issue 1, Rumble in Snack City, with The Munchies title logo and the Rumble in Snack City title: the Snack Pack heroes stand on a rooftop beneath a giant, glowering blender.">
@@ -137,5 +142,6 @@
 </dialog>
 <script src="assets/site.js" defer></script>
 <script src="assets/lightning.js" defer></script>
+<script src="assets/audio.js" defer></script>
 </body>
 </html>
