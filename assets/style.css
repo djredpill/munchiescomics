@@ -100,3 +100,7 @@ footer{text-align:center;padding:1.2rem 1rem 1.6rem;font-family:system-ui,sans-s
 .crew-icon{height:4.6rem;width:auto;display:block;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.6))}
 .crew-meet{font-size:1.6rem;font-weight:400;color:#FFD400;text-shadow:2px 2px 0 #000;text-transform:uppercase;margin:.2rem 0 .2rem}
 .crew-line{margin-bottom:.9rem}
+
+/* Item 12: Snack City Spire on a purple storm sky (site skyline art clouds + static QIM bolt art), no white background */
+.places .landmark{background:#1b0a3a url("img/spire-storm-backdrop.webp") center top/cover no-repeat}
+.places .landmark img{background:transparent}
