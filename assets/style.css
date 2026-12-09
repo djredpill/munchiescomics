@@ -91,9 +91,11 @@ footer{text-align:center;padding:1.2rem 1rem 1.6rem;font-family:system-ui,sans-s
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-/* Snack City Spire: first, full width, on top */
+/* Rooftop Snack City view: first, full width, on top (Mr. Munchman's finished image, full frame) */
+.places{grid-template-columns:repeat(3,minmax(0,1fr))}
 .places .landmark{grid-column:1/-1}
-.places .landmark img{aspect-ratio:auto;max-height:620px;object-fit:contain;background:#fff}
+.places .landmark img{aspect-ratio:auto;height:auto;object-fit:contain}
+@media (max-width:820px){.places{grid-template-columns:1fr}}
 
 /* crew headings with icons + repeated Meet the Munchies line */
 .group .crew-title{display:inline-flex;align-items:center;gap:.6rem}
@@ -101,9 +103,6 @@ footer{text-align:center;padding:1.2rem 1rem 1.6rem;font-family:system-ui,sans-s
 .crew-meet{font-size:1.6rem;font-weight:400;color:#FFD400;text-shadow:2px 2px 0 #000;text-transform:uppercase;margin:.2rem 0 .2rem}
 .crew-line{margin-bottom:.9rem}
 
-/* Item 12: Snack City Spire on a purple storm sky (site skyline art clouds + static QIM bolt art), no white background */
-.places .landmark{background:#1b0a3a url("img/spire-storm-backdrop.webp") center top/cover no-repeat}
-.places .landmark img{background:transparent}
 
 /* purple lightning background (QIM opening clip bolt layer art) */
 .lightning{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
