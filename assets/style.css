@@ -104,3 +104,25 @@ footer{text-align:center;padding:1.2rem 1rem 1.6rem;font-family:system-ui,sans-s
 /* Item 12: Snack City Spire on a purple storm sky (site skyline art clouds + static QIM bolt art), no white background */
 .places .landmark{background:#1b0a3a url("img/spire-storm-backdrop.webp") center top/cover no-repeat}
 .places .landmark img{background:transparent}
+
+/* purple lightning background (QIM opening clip bolt layer art) */
+.lightning{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.lightning-glow{position:absolute;inset:0;opacity:0;mix-blend-mode:screen;background:radial-gradient(ellipse 110% 42% at 50% -5%,rgba(177,112,228,.5),rgba(140,80,210,.16) 55%,rgba(0,0,0,0) 100%)}
+.lightning .bolt{position:absolute;height:auto;opacity:0;mix-blend-mode:screen;pointer-events:none}
+.lightning .bolt-top{top:0;left:50%;width:min(100vw,1500px);transform:translateX(-50%)}
+.lightning .bolt-side{width:clamp(90px,13vw,210px);top:0}
+.lightning .bolt-side-left{left:0;transform:scaleX(-1)}
+.lightning .bolt-side-right{right:0}
+@media (min-width:821px) and (max-width:1279px){
+  /* two-column hero fills the width (e.g. iPad landscape): side bolts stay small in the top corners */
+  .lightning .bolt-side{width:84px;top:0}
+}
+@media (min-width:1280px){
+  /* desktop: side bolts run down the margins beside the 1180px content column */
+  .lightning .bolt-side{width:clamp(110px,calc((100vw - 1180px)/2 + 60px),230px);top:2vh}
+}
+@media (max-width:820px){
+  /* portrait / phone: keep side bolts small and tight to the edges, in the sky above the hero */
+  .lightning .bolt-side{width:clamp(56px,16vw,100px);top:0}
+}
+@media (prefers-reduced-motion:reduce){.lightning{display:none}}
