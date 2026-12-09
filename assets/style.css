@@ -94,3 +94,9 @@ footer{text-align:center;padding:1.2rem 1rem 1.6rem;font-family:system-ui,sans-s
 /* Snack City Spire: first, full width, on top */
 .places .landmark{grid-column:1/-1}
 .places .landmark img{aspect-ratio:auto;max-height:620px;object-fit:contain;background:#fff}
+
+/* crew headings with icons + repeated Meet the Munchies line */
+.group .crew-title{display:inline-flex;align-items:center;gap:.6rem}
+.crew-icon{height:4.6rem;width:auto;display:block;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.6))}
+.crew-meet{font-size:1.6rem;font-weight:400;color:#FFD400;text-shadow:2px 2px 0 #000;text-transform:uppercase;margin:.2rem 0 .2rem}
+.crew-line{margin-bottom:.9rem}
