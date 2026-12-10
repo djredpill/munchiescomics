@@ -178,3 +178,15 @@ h3.group.team-title{border-bottom:0;padding-bottom:0;margin:1.8rem 0 .4rem}
 .nm-glaze{--k:2.2549;--cx:49.625%;--cy:50.621%;--ar:2.8992}
 @media (max-width:820px){.nm-grid{--H:90px}}
 @media (max-width:480px){.nm-grid{--H:84px}}
+
+/* layout centering preview (Dec 10, 2026, approved by Mr. Munchman): center team name marks and section content,
+   remove the yellow vertical bars beside name-list items, and split long descriptions onto two lines on wide screens only */
+#characters,#city{text-align:center}
+#characters .sub,#city .tap-note,#characters .tap-note{margin-inline:auto}
+.team-namemark{margin-inline:auto}
+.namelist li{border-left:0;padding-left:0}
+.nl-hns li,.nl-stalemates li,#city .namelist li{display:flex;flex-direction:column;align-items:center;text-align:center}
+.nl-hns .nl-desc,.nl-stalemates .nl-desc,#city .nl-desc{max-width:100%}
+/* manual two-line breaks for long descriptions: wide/landscape screens only */
+br.wide-br{display:none}
+@media (min-width:821px){br.wide-br{display:inline}}
