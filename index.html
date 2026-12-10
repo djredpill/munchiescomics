@@ -114,17 +114,20 @@
     <h2 id="signup-h">Get the Munchies news</h2>
     <p class="lead">Sign up to be the first to know when Snack City launches.</p>
     <p class="lead">Tentative launch: mid-January to mid-February 2027.</p>
-    <form class="signup-form" action="https://formsubmit.co/fans@munchiescomics.com" method="POST">
-      <input type="hidden" name="_subject" value="New Munchies newsletter signup">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://munchiescomics.com/thanks.html">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <form class="signup-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="2d546922-ba94-4c29-af93-038185ae6948">
+      <input type="hidden" name="subject" value="New Munchies newsletter signup">
+      <input type="hidden" name="from_name" value="munchiescomics.com">
+      <input type="hidden" name="redirect" value="https://munchiescomics.com/thanks.html">
+      <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
       <label for="email">Email address</label>
       <div class="row">
         <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
         <button class="btn" type="submit">Sign me up</button>
       </div>
+      <div class="h-captcha" data-captcha="true"></div>
     </form>
+    <script src="https://web3forms.com/client/script.js" async defer></script>
   </section>
 </main>
 
