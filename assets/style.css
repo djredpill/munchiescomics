@@ -206,3 +206,6 @@ br.wide-br{display:none}
 @media (max-width:480px){
   .hero-signup .signup-form .btn{width:100%}
 }
+
+/* social follow line above the footer icons (Dec 14, 2026, approved by Mr. Munchman) */
+.social-plea{text-align:center;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;letter-spacing:0;font-size:1.15rem;line-height:1.5;color:#fff;text-shadow:1px 1px 0 #000;max-width:44rem;margin:0 auto .9rem;padding:0 .5rem}
