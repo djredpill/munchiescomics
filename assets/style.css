@@ -190,3 +190,19 @@ h3.group.team-title{border-bottom:0;padding-bottom:0;margin:1.8rem 0 .4rem}
 /* manual two-line breaks for long descriptions: wide/landscape screens only */
 br.wide-br{display:none}
 @media (min-width:821px){br.wide-br{display:inline}}
+
+/* signup at top preview (Dec 14, 2026): full newsletter form moved under the logo and tagline,
+   yellow jump button removed, bottom form replaced by one reminder line */
+.hero-signup{width:100%;max-width:600px;margin:.4rem 0 .2rem;padding:1.2rem clamp(.8rem,3vw,1.6rem) 1.4rem}
+.hero-signup h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+.hero-signup .signup-form{margin-top:1rem;width:100%}
+.hero-signup .h-captcha{display:flex;justify-content:center;margin-top:1rem}
+.hero-signup .h-captcha:empty{margin-top:0}
+#signup{scroll-margin-top:1rem}
+.signup-reminder{text-align:center}
+.signup-reminder .lead{margin-inline:auto;font-size:1.2rem}
+.signup-reminder a{color:#FFD400;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700}
+.signup-reminder a:hover,.signup-reminder a:focus-visible{color:#3EF2FF}
+@media (max-width:480px){
+  .hero-signup .signup-form .btn{width:100%}
+}
