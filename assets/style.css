@@ -218,3 +218,10 @@ br.wide-br{display:none}
 .hero-stack .teaser{margin-top:.8rem}
 @media (max-width:820px){.hero-stack .hero-cover{max-width:300px}}
 @media (max-width:480px){.hero-stack .hero-cover{max-width:260px}}
+
+/* holiday greeting video preview (Dec 19, 2026): vertical 9:16 video placed between the logo and the Issue 1 cover,
+   order: Coming Soon / The Universe of, logo, holiday greeting video, Issue 1 cover, tagline, signup, sound buttons */
+.hero-video{width:100%;max-width:340px;margin:1.6rem 0 .4rem;text-align:center}
+.hero-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:5px solid #000;border-radius:6px;box-shadow:10px 10px 0 #000,0 0 40px rgba(255,212,0,.35)}
+@media (max-width:820px){.hero-video{max-width:300px}}
+@media (max-width:480px){.hero-video{max-width:280px}}
