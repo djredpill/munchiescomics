@@ -83,6 +83,25 @@
   renderTheme();
   renderThunder();
 
+  /* holiday greeting video (Dec 19, 2026, approved by Mr. Munchman): the video and the page sounds pause each other.
+     - When the holiday video starts playing, pause the theme song (its button label resets on the pause event) and stop any thunder clip.
+     - When the theme song starts playing, pause the holiday video.
+     - While the holiday video is playing, lightning thunder stays silent so it does not play over the greeting. */
+  var holiday = document.querySelector('.hero-video video');
+  if (holiday) {
+    function holidayPlaying() { return !holiday.paused && !holiday.ended; }
+    holiday.addEventListener('play', function () {
+      if (themePlaying()) theme.pause();
+      stopThunder();
+      renderTheme();
+    });
+    theme.addEventListener('play', function () {
+      if (holidayPlaying()) holiday.pause();
+    });
+    var thunderAllowedBase = thunderAllowed;
+    thunderAllowed = function () { return thunderAllowedBase() && !holidayPlaying(); };
+  }
+
   window.MunchiesAudio = {
     thunderAllowed: thunderAllowed,
     state: function () { return { thunderOn: thunderOn, interacted: interacted, themePlaying: themePlaying(), reducedMotion: rm.matches, thunderPlaying: !!(current && !current.paused) }; }
