@@ -228,3 +228,5 @@ br.wide-br{display:none}
 /* Mac & Cheese promo video preview (Dec 27, 2026): Mac & Cheese's official name mark (nm-mac-and-cheese.webp, unedited) centered above the video */
 .hero-video-namemark{display:block;width:min(100%,360px);height:auto;margin:0 auto .8rem}
 @media (max-width:480px){.hero-video-namemark{width:min(100%,280px);margin-bottom:.6rem}}
+.hero-video-intro{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;letter-spacing:0;font-size:clamp(1.05rem,2.4vw,1.3rem);line-height:1.45;font-weight:700;color:#fff;text-shadow:2px 2px 0 #000;max-width:36rem;margin:0 auto .55rem;padding:0 .5rem}
+.hero-video-intro span{color:#FFD400;white-space:nowrap}
